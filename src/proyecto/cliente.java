@@ -3,18 +3,16 @@ package proyecto;
 public class cliente {
 String nombre;
 int DNI;
-public cliente(String nombre, int dNI) {
+public cliente(String nombre, int DNI) {
 	super();
 	this.nombre = nombre;
-	DNI = dNI;
+	this.DNI = DNI;
 }
 
 public String getNombre() {
 	return nombre;
 }
-/**
- * @param nombre the nombre to set
- */
+
 public void setNombre(String nombre) {
 	this.nombre = nombre;
 }
@@ -24,11 +22,12 @@ public int getDNI() {
 }
 
  
-public void setDNI(int dNI) {
-	DNI = dNI;
+public void setDNI(int DNI) {
+	this.DNI = DNI;
 }
-	void mostarInfo() {
-		System.out.println("Nombre del cliente " + nombre +  " DNI " + DNI);
+	public void mostrarInformacion() {
+		System.out.println( " Nombre del cliente " + nombre +  " DNI " + DNI
+				);
 	}
 }
 

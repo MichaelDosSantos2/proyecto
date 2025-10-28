@@ -8,7 +8,7 @@ public class Equipaje extends Asiento{ // herencia
 	}
 
 	public void mostarInfo() {
-		System.out.println("");
+		System.out.println("tu equipaje es una " + getEquipaje());
 			
 		}
 	

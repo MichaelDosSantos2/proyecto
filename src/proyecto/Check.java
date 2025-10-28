@@ -30,6 +30,6 @@ void mostarInfo() {
 	int min = 1;
 	int max=9999;
 	int aleatorio = (int) (Math.random() * (max - min + 1) + min);
-	System.out.println("Entero aleatorio (" + min + "-" + max + "): " + aleatorio);
+	System.out.println("tu numero de check-in es  " + aleatorio);
 }
 }

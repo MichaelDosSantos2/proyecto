@@ -1,6 +1,7 @@
 package proyecto;
 
 public class Asiento {
+private static final String Cliente = null;
 Destino destino;// asociacion
 String fila;
 int asiento;
@@ -36,6 +37,6 @@ public void setAsiento(int asiento) {
 	this.asiento = asiento;
 }
 void mostarInfo() {
-	System.out.println("");
+	System.out.println(  " su fila es " + getFila() + " y su asiento es " + getAsiento());
 }
 }
