@@ -37,6 +37,6 @@ public void setAsiento(int asiento) {
 	this.asiento = asiento;
 }
 void mostarInfo() {
-	System.out.println(  " su fila es " + getFila() + " y su asiento es " + getAsiento());
+	System.out.println(  " su fila es " + fila + " y su asiento es " + asiento);
 }
 }

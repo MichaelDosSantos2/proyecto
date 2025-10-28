@@ -3,16 +3,18 @@ import java .util.Scanner;
 public class Main {
 
 	
-	public static  cliente cli;
-	private static Asiento variab;
-	private static Equipaje vari;
-	private static Check var;
-	private static String destino;
+	
+	
 
 	
+	@SuppressWarnings("null")
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-		
+		cliente cli = null;
+		Equipaje equip = null ;
+		 Check check = null ;
+		 String destino=null;
+		Asiento asi=null;
 System.out.println("Este programa simula la venta de pasaje de una aerilinea");
 System.out.println(" y la interaccion de 2 personas. una agente de viajes quie va a manipular el programa");
 System.out.println("y la otra persona es el cliente (futuro pasajero)");
@@ -49,15 +51,19 @@ do {
 	switch(i){
 	 
 case 1 :
+	destino= des[0];
 	System.out.println("Destino "  + des[0]  );
 	break;
 case 2:
+	destino= des[1];
 	System.out.println( "Destino "  + des[1] );
 	break;
 case 3:
+	destino= des[2];
 	System.out.println("Destino "  +  des[2] );
 	break;
 case 4 :
+	destino= des[3];
 	System.out.println("Destino "  + des[3] );
 	break;
 case 5:
@@ -65,7 +71,7 @@ case 5:
 		String nombre = sc.next();
 		System.out.println("DNI del cliente");
 		int DNI =sc.nextInt();
-		cliente cli =new cliente(nombre,DNI );
+		cli =new cliente(nombre,DNI );
 		cli.mostrarInformacion();
 		System.out.println("----------------------------");
 		System.out.println("----------------------------");
@@ -73,15 +79,15 @@ case 5:
 	String fila =sc.next();
 	System.out.println("Asiento designado designada (un numero)");
 	int asiento= sc.nextInt();
-	Asiento asi = new Asiento( null, fila, asiento);
-	Asiento variab= asi;
+	 asi = new Asiento( null, fila, asiento);
+	
 	asi.mostarInfo();
 	System.out.println("----------------------------");
 	System.out.println("----------------------------");
 	System.out.println("que tipo de equipaje lleva ?( mochila o valija)");
 	String equipaje = sc.next();
 	
-	Equipaje equip = new Equipaje(null, equipaje, 0, null);
+	 equip = new Equipaje(null, equipaje, 0, null);
 		 
 	int mochila = 0;
 	int valija= 1;	 
@@ -92,9 +98,8 @@ case 5:
 	}
 		System.out.println("----------------------------");
 		System.out.println("----------------------------");
-		Check check =new Check(equip, DNI);
-		Equipaje vari = equip;
-		Check var= check;
+		 check =new Check(equip, DNI);
+		
 		check.mostarInfo();
 	break;
 case 6:
@@ -115,16 +120,15 @@ case 6:
 	
 	System.out.println("Datos personales ");
 	cli.mostrarInformacion();
-	System.out.println("destino " + des[i]);
-	System.out.println("su asiento designado es " );
-	Asiento asi ;
-	variab.mostarInfo();
-	System.out.println("tu equipaje es " );
-	Equipaje equip ;
-	vari.mostarInfo();
-	System.out.println("tu numero de check-in es " );
-	Check check ;
-	var.mostarInfo();
+	System.out.println("destino es " + destino);
+
+	
+	asi.mostarInfo();
+	
+	equip.mostarInfo();
+	
+	
+	check.mostarInfo();
 	System.out.println("gracias por elegirnos que tenga un hermoso viaje");
 	}
 }

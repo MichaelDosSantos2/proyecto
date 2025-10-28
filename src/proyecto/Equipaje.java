@@ -8,7 +8,13 @@ public class Equipaje extends Asiento{ // herencia
 	}
 
 	public void mostarInfo() {
-		System.out.println("tu equipaje es una " + getEquipaje());
+		String mochila = null;
+		String valija = null;
+		if(mochila == valija) {
+		System.out.println(" tu equipaje es una " + getEquipaje());
+	}else {
+		System.out.println(" tu equipaje es una " + getEquipaje());
+	}
 			
 		}
 	

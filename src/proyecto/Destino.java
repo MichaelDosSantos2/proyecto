@@ -35,6 +35,6 @@ public void setSalida(String salida) {
 	this.salida = salida;
 }
 void mostrarInfo() {
-System.out.print(" datos del Cliente " + cliente + " salida desde  " + salida + " destino " + destino);
+System.out.print( " salida desde  " + salida + " destino " + destino);
 }
 }
