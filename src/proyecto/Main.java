@@ -44,7 +44,7 @@ do {
 	System.out.println("-----------------");
 	System.out.println("-----------------");
 	System.out.println("Despues de haber elejido el destino presione 5 para continuamos con otros datos");
-	
+	System.out.println(" 6) ver voleto");
 	i =sc .nextInt();
 	
 	
@@ -87,20 +87,14 @@ case 5:
 	System.out.println("que tipo de equipaje lleva ?( mochila o valija)");
 	String equipaje = sc.next();
 	
-	 equip = new Equipaje(null, equipaje, 0, null);
-		 
-	int mochila = 0;
-	int valija= 1;	 
-		if(mochila<= valija) {
-		System.out.println(" tu equipaje es una " + equipaje);
-	}else {
-		System.out.println(" tu equipaje es una " + equipaje);
-	}
+	  equip =new Equipaje(null, equipaje, 0, equipaje);
+		
+	equip.mostarInfo();
 		System.out.println("----------------------------");
 		System.out.println("----------------------------");
 		 check =new Check(equip, DNI);
 		
-		check.mostarInfo();
+		
 	break;
 case 6:
 	System.out.println(" salir de planilla ");
@@ -125,9 +119,10 @@ case 6:
 	
 	asi.mostarInfo();
 	
+	
 	equip.mostarInfo();
 	
-	
+	 check =new Check(null, 0);
 	check.mostarInfo();
 	System.out.println("gracias por elegirnos que tenga un hermoso viaje");
 	}
