@@ -10,7 +10,7 @@ public class Equipaje extends Asiento{ // herencia
 	}
 	
 	public void mostarInfo() {
-		if(equipaje.equals("mochila")) {
+		if(equipaje.equals("mochila")) {// sirve para comparar el contenido de dos objetos
 	System.out.println(" tu equipaje es una  mochila " );
 		}else if(equipaje.equals("valija")) {
 			System.out.println(" tu equipaje es una  valija " );
